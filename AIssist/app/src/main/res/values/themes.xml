@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.AIssist" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- Keep your color items inside -->
+    </style>
+</resources>

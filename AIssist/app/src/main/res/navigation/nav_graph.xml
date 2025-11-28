@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/ticketsFragment">
+
+    <fragment
+        android:id="@+id/ticketsFragment"
+        android:name="com.example.aissist.ui.tickets.TicketsFragment"
+        android:label="Tickets"
+        tools:layout="@layout/fragment_tickets" />
+
+    <fragment
+        android:id="@+id/ticketDetailsFragment"
+        android:name="com.example.aissist.ui.tickets.TicketDetailsFragment"
+        android:label="Detalhes do Ticket"
+        tools:layout="@layout/fragment_ticket_details">
+
+        <argument
+            android:name="ticketId"
+            app:argType="long" />
+    </fragment>
+
+    <action
+        android:id="@+id/action_ticketsFragment_to_ticketDetailsFragment"
+        app:destination="@id/ticketDetailsFragment"
+        app:enterAnim="@anim/nav_default_enter_anim"
+        app:exitAnim="@anim/nav_default_exit_anim"
+        app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+        app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+</navigation>
